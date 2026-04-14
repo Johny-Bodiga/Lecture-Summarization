@@ -1,0 +1,33 @@
+Dataset:
+1.Coursera Lecture Dataset ->Text
+2.TVSum50 -> Video
+
+Models:
+1.PEGASUS
+Specifically designed for summarization tasks
+
+Uses Gap Sentence Generation (GSG) training
+
+Performs extremely well on long lecture transcripts
+
+2. BART
+Why BART is good
+
+Very strong baseline summarization model
+
+Generates coherent and readable summaries
+
+Easy to fine-tune on datasets like Coursera lectures
+
+3. FLAN‑T5
+Why FLAN-T5 is powerful
+
+Converts every task into text-to-text format
+
+Works very well with instruction prompts
+
+cd lecture_summarization_project_ready
+py -3.10 -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run app.py

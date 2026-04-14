@@ -1,0 +1,9 @@
+
+streamlit
+transformers==4.41.2
+torch
+sentencepiece
+accelerate
+openai-whisper
+ffmpeg-python
+pdfplumber
